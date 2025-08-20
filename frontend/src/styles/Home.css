@@ -1,0 +1,59 @@
+.home-bg {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1538474705339-76f9a69bc49a?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.overlay {
+  position: absolute;  /* FIX: overlay must sit on top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 30, 0.6); /* transparent dark */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.home-content {
+  position: relative;  /* so text is above overlay */
+  z-index: 2;
+  max-width: 800px;
+  text-align: center;
+}
+.home-bg {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1538474705339-76f9a69bc49a?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 30, 0.65); /* transparent dark layer */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.home-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  text-align: center;
+  color: white;
+}
